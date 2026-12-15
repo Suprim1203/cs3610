@@ -1,6 +1,6 @@
 from abc import ABC, abstractmethod
 
-# Template Method
+
 class Juice(ABC):
     def makeJuice(self):
         self.peelFruit()
